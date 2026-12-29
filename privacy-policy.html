@@ -30,14 +30,14 @@ footer { color:var(--muted); font-size:.85rem; margin-top:3rem; }
       <div class="lang"><a href="#en">English</a><a href="#de">Deutsch</a></div>
 
       <h1 id="en">Privacy Policy for ADHS Planer</h1>
-      <p class="date">Last updated: 13 September 2026</p>
+      <p class="date">Last updated: 29 December 2026</p>
 
       <p>ADHS Planer helps you plan and keep daily habits and routines. Everything you enter stays on your device.</p>
 
       <div class="key">
         <strong>The short version:</strong> the app has no user account, no server, no analytics,
-        no advertising. The only permission it asks for is notifications, and only if you turn
-        reminders on. It cannot send your data anywhere, because it contains no networking code.
+        no advertising. It asks for permission to show notifications only when you turn reminders
+        on or start a focus timer. It cannot send your data anywhere, because it contains no networking code.
       </div>
 
       <h2>1. Who is responsible</h2>
@@ -64,12 +64,17 @@ footer { color:var(--muted); font-size:.85rem; margin-top:3rem; }
 
       <h2>5. Permissions</h2>
       <p>The app does not use location, camera, microphone, contacts, file access or health data.</p>
-      <p>The only permission it ever asks for is <strong>notifications</strong>, and only at the
-      moment you switch reminders on. Decline and the app keeps working; nothing else changes.
-      The released Android package declares exactly three permissions, all of them needed for
-      local reminders: showing a notification, waking the device at the set time, and restoring
-      your reminders after a restart.</p>
-      <p>Reminders are generated on your device by the system clock. There is no push service,
+      <p>The app asks for <strong>notifications</strong>, and only at the moment you switch
+      reminders on or, from version 1.0.2, start a focus timer. Decline and the app keeps
+      working; you just get no alerts.</p>
+      <p>From version 1.0.2, the app can alert you when a focus timer ends. For this alert to
+      arrive right on time, some Android versions need you to allow
+      <strong>"Alarms &amp; reminders"</strong> in the system settings. This is optional; without it
+      the alert may arrive late.</p>
+      <p>The Android package declares only permissions needed for these local alerts: showing a
+      notification, waking the device at the set time, restoring your reminders after a restart
+      and, from version 1.0.2, triggering alerts at an exact time.</p>
+      <p>Reminders and timer alerts are generated on your device by the system clock. There is no push service,
       no messaging token and no server involved — the app cannot receive anything from outside.</p>
 
       <h2>6. Deleting your data</h2>
@@ -102,15 +107,15 @@ footer { color:var(--muted); font-size:.85rem; margin-top:3rem; }
       <hr />
 
       <h1 id="de">Datenschutzerklärung für ADHS Planer</h1>
-      <p class="date">Stand: 13. September 2026</p>
+      <p class="date">Stand: 29. Dezember 2026</p>
 
       <p>ADHS Planer hilft dabei, tägliche Gewohnheiten und Routinen zu planen und
       durchzuhalten. Alles, was eingegeben wird, bleibt auf dem Gerät.</p>
 
       <div class="key">
         <strong>Kurz gesagt:</strong> Die App hat kein Benutzerkonto, keinen Server, keine
-        Analyse und keine Werbung. Die einzige Berechtigung, die sie erfragt, sind Benachrichtigungen —
-        und nur, wenn Erinnerungen eingeschaltet werden. Daten kann sie gar nicht weitergeben,
+        Analyse und keine Werbung. Nach Benachrichtigungen fragt sie erst, wenn Erinnerungen
+        eingeschaltet werden oder ein Fokus-Timer startet. Daten kann sie gar nicht weitergeben,
         weil sie keinen Netzwerkcode enthält.
       </div>
 
@@ -139,12 +144,18 @@ footer { color:var(--muted); font-size:.85rem; margin-top:3rem; }
       <h2>5. Berechtigungen</h2>
       <p>Die App nutzt weder Standort noch Kamera, Mikrofon, Kontakte, Dateizugriff oder
       Gesundheitsdaten.</p>
-      <p>Die einzige Berechtigung, die sie überhaupt erfragt, sind <strong>Benachrichtigungen</strong> —
-      und zwar erst in dem Moment, in dem Erinnerungen eingeschaltet werden. Wer ablehnt, kann die
-      App unverändert weiter nutzen. Das veröffentlichte Android-Paket deklariert genau drei
-      Berechtigungen, alle für lokale Erinnerungen nötig: eine Meldung anzeigen, das Gerät zur
-      eingestellten Zeit aufwecken und die Erinnerungen nach einem Neustart wiederherstellen.</p>
-      <p>Die Erinnerungen entstehen auf dem Gerät über die Systemuhr. Es gibt keinen Push-Dienst,
+      <p>Die App fragt nach <strong>Benachrichtigungen</strong>, und zwar erst in dem Moment, in dem
+      Erinnerungen eingeschaltet werden oder, ab Version 1.0.2, ein Fokus-Timer startet. Wer
+      ablehnt, kann die App weiter nutzen und bekommt nur keine Meldungen.</p>
+      <p>Ab Version 1.0.2 kann sich die App melden, wenn ein Fokus-Timer abgelaufen ist. Damit diese
+      Meldung pünktlich kommt, muss bei manchen Android-Versionen in den Systemeinstellungen
+      <strong>„Wecker und Erinnerungen“</strong> erlaubt werden. Das ist freiwillig; ohne diese
+      Erlaubnis kommt die Meldung eventuell später.</p>
+      <p>Das Android-Paket deklariert nur Berechtigungen, die für diese lokalen Meldungen nötig sind:
+      eine Meldung anzeigen, das Gerät zur eingestellten Zeit aufwecken, die Erinnerungen nach
+      einem Neustart wiederherstellen und, ab Version 1.0.2, Meldungen zu einer genauen Uhrzeit
+      auslösen.</p>
+      <p>Erinnerungen und Timer-Meldungen entstehen auf dem Gerät über die Systemuhr. Es gibt keinen Push-Dienst,
       kein Nachrichten-Token und keinen Server — die App kann von außen gar nichts empfangen.</p>
 
       <h2>6. Löschen von Daten</h2>
